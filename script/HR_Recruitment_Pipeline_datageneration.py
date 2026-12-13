@@ -10,7 +10,7 @@ print("Initializing HR Recruitment Pipeline Data Generation...")
 # 1. Dim_Jobs: 50 Open Requisitions across 6 Departments
 departments = ['Engineering', 'Data & BI', 'Product', 'Sales', 'Marketing', 'HR & Operations']
 levels = ['L1 - Junior', 'L2 - Mid', 'L3 - Senior', 'L4 - Lead', 'L5 - Manager']
-hiring_managers = ['Sarah Jenkins', 'David Chen', 'Elena Rostova', 'Marcus Brody', 'Priya Patel', 'James Wilson']
+hiring_managers = ['Sarah Jenkins', 'David Chen', 'Elena Rostova', 'Marcus Taylor', 'Priya Patel', 'James Wilson']
 
 jobs_data = []
 base_date = datetime(2025, 1, 1)
@@ -36,14 +36,14 @@ df_jobs = pd.DataFrame(jobs_data)
 
 # 2. Dim_Recruiters: 8 Specialized Recruiters
 recruiters_data = [
-    {'RecruiterID': 'REC-01', 'Recruiter_Name': 'Alex Mercer', 'Specialization': 'Engineering', 'Seniority': 'Senior'},
+    {'RecruiterID': 'REC-01', 'Recruiter_Name': 'Alex Borrison', 'Specialization': 'Engineering', 'Seniority': 'Senior'},
     {'RecruiterID': 'REC-02', 'Recruiter_Name': 'Jordan Vance', 'Specialization': 'Data & BI', 'Seniority': 'Senior'},
-    {'RecruiterID': 'REC-03', 'Recruiter_Name': 'Taylor Swift', 'Specialization': 'Sales', 'Seniority': 'Mid'},
+    {'RecruiterID': 'REC-03', 'Recruiter_Name': 'Taylor Reed', 'Specialization': 'Sales', 'Seniority': 'Mid'},
     {'RecruiterID': 'REC-04', 'Recruiter_Name': 'Morgan Sterling', 'Specialization': 'Product', 'Seniority': 'Lead'},
     {'RecruiterID': 'REC-05', 'Recruiter_Name': 'Casey Ryans', 'Specialization': 'Marketing', 'Seniority': 'Junior'},
     {'RecruiterID': 'REC-06', 'Recruiter_Name': 'Riley Thorne', 'Specialization': 'HR & Operations', 'Seniority': 'Mid'},
     {'RecruiterID': 'REC-07', 'Recruiter_Name': 'Jamie Lee', 'Specialization': 'Engineering', 'Seniority': 'Junior'},
-    {'RecruiterID': 'REC-08', 'Recruiter_Name': 'Quinn Fabray', 'Specialization': 'Data & BI', 'Seniority': 'Mid'}
+    {'RecruiterID': 'REC-08', 'Recruiter_Name': 'Quinn Foster', 'Specialization': 'Data & BI', 'Seniority': 'Mid'}
 ]
 df_recruiters = pd.DataFrame(recruiters_data)
 
